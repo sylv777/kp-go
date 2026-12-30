@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer"><title>Актёрское образование — опрос</title>
+<style>body{font:18px system-ui,sans-serif;background:#f3ead8;color:#222;display:grid;place-items:center;min-height:100dvh;margin:0}main{padding:24px;max-width:30rem;text-align:center}a{color:#32534c}</style></head>
+<body><main><h1>Открываем анкету…</h1><p>Переход учитывается в общей статистике исследования.</p><p><a href="https://forms.yandex.ru/u/6b2ffb46974ab28637b033fa/?utm_source=serbia_actors&amp;utm_medium=personal_message&amp;utm_campaign=institutik_research" rel="noreferrer">Перейти к анонимному опросу</a></p></main>
+<script>
+(function() {
+  "use strict";
+  const destination = "https://forms.yandex.ru/u/6b2ffb46974ab28637b033fa/?utm_source=serbia_actors&utm_medium=personal_message&utm_campaign=institutik_research";
+  const counter = "https://abacus.jasoncameron.dev/hit/kpteatr-jim/institutik_serbia_actors_20261230";
+  let redirected = false;
+  function go() { if (!redirected) { redirected = true; location.replace(destination); } }
+  const timer = setTimeout(go, 1200);
+  try {
+    fetch(counter, { method:"GET", cache:"no-store", credentials:"omit", referrerPolicy:"no-referrer", keepalive:true })
+      .catch(function(){})
+      .finally(function(){ clearTimeout(timer); go(); });
+  } catch (_) { clearTimeout(timer); go(); }
+})();
+</script></body></html>
